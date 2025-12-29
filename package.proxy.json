@@ -1,0 +1,22 @@
+{
+  "name": "gratech-ai-proxy",
+  "version": "1.0.0",
+  "description": "🤖 GraTech AI Proxy - Azure Functions Gateway for AI Models",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0"
+  },
+  "devDependencies": {
+    "azure-functions-core-tools": "^4.x"
+  },
+  "author": {
+    "name": "Suliman Nazal Alshammari",
+    "email": "admin@gratech.sa",
+    "url": "https://gratech.sa"
+  },
+  "license": "MIT"
+}

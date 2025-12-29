@@ -1,0 +1,12 @@
+{
+  "name": "gratech-ai-proxy",
+  "version": "1.0.0",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start",
+    "deploy": "func azure functionapp publish gratech-ai-proxy"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0"
+  }
+}
